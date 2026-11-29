@@ -26,3 +26,4 @@ elif choice == "4":
 
 else:
     print("Invalid choice")
+#Testing automatic push
