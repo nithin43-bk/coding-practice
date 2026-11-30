@@ -15,3 +15,4 @@ print("Science:", science)
 print("English:", english)
 print("Total:", total)
 print("Average:", average)
+#Testing automatic pushS
