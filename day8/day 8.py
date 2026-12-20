@@ -25,3 +25,10 @@ def greet():
     name = input("Enter your name: ")
     print("Hello,", name)
 greet()
+
+def add(a,b):
+    print("Sum:", a+b)
+    (a,b)=(20,30)
+    (a,b)=(40,50)
+    (a,b)=(60,70)
+
