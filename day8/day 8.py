@@ -26,11 +26,9 @@ def greet():
     print("Hello,", name)
 greet()
 
-def add(a,b):
-    print("Sum:", a+b)
-    (a,b)=(20,30)
-    (a,b)=(40,50)
-    (a,b)=(60,70)
-    
+def add(a, b):
+    print(a + b)
 
+add(10, 20)
+add(50, 30)
 
