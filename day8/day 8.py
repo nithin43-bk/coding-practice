@@ -37,3 +37,20 @@ def student_info(name, age):
     print("Age:", age)
 
 student_info("Nithin", 20)
+def square(num):
+    return num * num
+
+answer = square(8)
+
+def addition(num1, num2):
+    return num1 + num2
+
+result = addition(10, 20)
+
+print("Addition:", result)
+
+def greet(name="Nithin", age=20):
+    
+    print("Hello,", name, "Age:", age)
+   
+    greet("rhahul", 30)
