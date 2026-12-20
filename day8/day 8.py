@@ -5,4 +5,19 @@ def add():
     total=a+b+c
     return total
 print("Total:", add())
-    
+
+def multiply():
+    a=10
+    b=20
+    c=30
+    total=a*b*c
+    return total
+def divide():
+    a=10
+    b=20
+    c=30
+    total=a/b/c
+    return total
+print("Total:", add())
+print("Product:", multiply())
+print("Quotient:", divide())
