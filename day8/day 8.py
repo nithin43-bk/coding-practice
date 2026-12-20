@@ -21,3 +21,7 @@ def divide():
 print("Total:", add())
 print("Product:", multiply())
 print("Quotient:", divide())
+def greet():
+    name = input("Enter your name: ")
+    print("Hello,", name)
+greet()
