@@ -50,7 +50,7 @@ result = addition(10, 20)
 print("Addition:", result)
 
 def greet(name="Nithin", age=20):
-    
     print("Hello,", name, "Age:", age)
-   
-    greet("rhahul", 30)
+
+greet()
+greet("Rahul", 30)
