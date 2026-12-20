@@ -32,8 +32,7 @@ def add(a, b):
 add(10, 20)
 add(50, 30)
 
-def student_info(name, age, is_student):
+def student_info(name, age,):
     print("Name:", name)
     print("Age:", age)
-    print("Is Student:", is_student)
 
