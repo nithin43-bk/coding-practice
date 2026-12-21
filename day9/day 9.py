@@ -76,4 +76,32 @@ print("Length:", len(numbers))
 print("Minimum:", min(numbers))
 print("Maximum:", max(numbers))
 print("Total:", sum(numbers))
+numbers = [10, 20, 30, 40, 50]
 
+numbers.reverse()
+print("Reversed List:", numbers)
+
+numbers.append(60)
+print("After Append:", numbers)
+
+numbers.pop(2)
+print("After Pop:", numbers)
+
+numbers.clear()
+print("After Clear:", numbers)
+
+numbers.insert(1, 15)
+print("After Insert:", numbers)
+
+numbers.extend([70, 80, 90])
+print("After Extend:", numbers)
+
+numbers.remove(15)
+print("After Remove:", numbers)
+
+numbers.sort()
+print("After Sort:", numbers)
+
+print("Minimum:", min(numbers))
+print("Maximum:", max(numbers))
+print("Total:", sum(numbers))
