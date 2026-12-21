@@ -105,3 +105,4 @@ print("After Sort:", numbers)
 print("Minimum:", min(numbers))
 print("Maximum:", max(numbers))
 print("Total:", sum(numbers))
+#Testing automatic push
